@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8">
+        <title>Acceso Denegado</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                text-align: center;
+                background-color: #f8d7da;
+                color: #721c24;
+                padding-top: 100px;
+            }
+            .container {
+                background: white;
+                display: inline-block;
+                padding: 30px;
+                border-radius: 8px;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            }
+            a {
+                display: inline-block;
+                margin-top: 20px;
+                text-decoration: none;
+                color: #007bff;
+            }
+            a:hover {
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h2>Acceso Denegado</h2>
+            <p>No tienes permisos para acceder a esta sección.</p>
+            <a th:href="@{/usuariosAuditoria}">Volver al inicio</a>
+        </div>
+    </body>
+</html>
